@@ -72,7 +72,7 @@ main_label = Label(text="TypeFade", font=UI_FONT_HEAD, background=BG_COLOR)
 
 paragraph = Label(text="Perfect for writers who need pressure, not procrastination.", font=UI_FONT_MAIN, background=BG_COLOR)
 
-paragraph_2 = Label(text="Don't stop typing, or else your text will disappear in 10 seconds.", font=UI_FONT_MAIN_2, background=BG_COLOR)
+paragraph_2 = Label(text="Don't stop typing or else your text will disappear in 10 seconds.", font=UI_FONT_MAIN_2, background=BG_COLOR)
 
 da_entry = Text(font=TYPE_FONT, background=BG_COLOR, width=100)
 
